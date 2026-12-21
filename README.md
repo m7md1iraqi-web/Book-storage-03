@@ -4,7 +4,6 @@
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
 ![Level](https://img.shields.io/badge/Level-Beginner-2ea44f?style=for-the-badge)
 
-[العربية](README.ar.md)
 
 A simple C++ console application that lists a small collection of books and tells you whether the chosen book is **used** or **new**. It is a beginner project for practicing the basics of C++.
 
